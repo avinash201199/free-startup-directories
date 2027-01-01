@@ -120,6 +120,7 @@ This is not a copy of an old list. In December 2026 we submitted [StartupsMap](h
 | **SaaSCity** | [saascity.io](https://saascity.io) | SaaS directory | In review |
 | **NxGn Tools** | [nxgntools.com](https://nxgntools.com) | Tools directory | Live |
 | **SaaSHub** | [www.saashub.com](https://www.saashub.com) | Software directory | Live |
+| **AffiliList** | [affililist.com/submit](https://www.affililist.com/submit) | SaaS / Affiliate | SaaS Affiliate Directory |
 | **Alternative.me** | [alternative.me](https://alternative.me) | Software directory | In review |
 | **Smol SaaS** | [smolsaas.com](https://smolsaas.com) | SaaS directory | Live |
 | **The Hack Stack** | [thehackstack.com](https://thehackstack.com) | Tools directory | Live |
